@@ -1,0 +1,8 @@
+﻿field,files,script_correct,script_accuracy_%,final_correct_after_review,final_accuracy_%
+title,9,7,77.8,8,88.9
+document_type,9,9,100,9,100
+issuing_body,9,8,88.9,9,100
+document_date,9,9,100,9,100
+creator,9,7,77.8,7,77.8
+proposed_filename,9,7,77.8,8,88.9
+ALL FIELDS,54 field values,47,87,50,92.6

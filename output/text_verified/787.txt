@@ -1,0 +1,100 @@
+[Verified 2026-11-29: text layer matches pdftotext and pdfplumber word for word and was compared with the page images. No corrections needed. Identical to output/text/787.txt below this line.]
+===== page 1 (text layer) =====
+AGENDA – REGULAR MEETING                                             1
+VILLAGE OF POTSDAM BOARD OF TRUSTEES
+FEBRUARY 3, 2020 – 6:00 P.M.
+
+
+
+POINT OUT THE LOCATION OF THE EXITS ON THE NORTH AND EAST WALLS OF
+THE BOARD ROOM. ADVISE THAT THE BOARD ROOM HAS A CAPACITY FOR 109
+PEOPLE.
+
+
+ROLL CALL:
+
+
+
+
+1.   ACCEPTANCE OF MINUTES:
+
+     January 20, 2020      Regular Meeting     6:00 p.m.
+
+
+2.   MAYOR'S COMMENTS:
+
+
+
+
+3.   TRUSTEE'S COMMENTS:
+
+
+
+
+4.   ADMINISTRATOR'S COMMENTS:
+
+
+
+
+5.   RECREATION DIRECTOR’S REPORT:
+
+
+
+
+6.   PUBLIC COMMENTS:
+
+===== page 2 (text layer) =====
+AGENDA – REGULAR MEETING                                                                     2
+VILLAGE OF POTSDAM BOARD OF TRUSTEES
+FEBRUARY 3, 2020 – 6:00 P.M.
+
+7.   NEW BUSINESS:
+
+     Trustee _________ Moved and Trustee _________ Seconded a resolution approving the
+     partial expenditures for the month of February 2020 in the amount of $76,198.95
+     chargeable to the following funds:
+
+     General Fund                                               $ 56,991.33
+     Water Fund                                                   11,951.34
+     Sewer Fund                                                    2,047.07
+     Trust & Agency Fund                                             595.00
+     Recreation Fund                                               4,614.21
+     TOTAL                                                      $ 76,198.95
+
+     Ayes ________                                               Nays ________
+
+
+     Trustee __________ Moved and Trustee __________ Seconded a resolution authorizing
+     and directing the Mayor or in his absence, the Deputy Mayor to execute and deliver an
+     Initial Customer Installation Commitment, Project # ES-ESN-0626 with the New York
+     Power Authority for the East Dam Hydro-Electric Generating Plant Renovation Project
+     with a Village repayment obligation of $4,074,872.43; and, offering a repayment term of
+     180 months at a fixed interest rate of 4.0 percent; and, further that a duplicate of this
+     resolution be forwarded to the New York State Office of Community Renewal and the
+     Dormitory Authority of the State of New York.
+
+     Ayes ________                                               Nays ________
+
+
+     Trustee __________ Moved and Trustee __________ Seconded a resolution approving
+     Change Order #1 to the engineering agreement by and between the Village of Potsdam,
+     NY Power Authority and Hatch Associates Consultants for the hydro electric engineering
+     services in connection with the East Dam Hydro Electric Generating Plant Renovation
+     Project in the amount of $99,200.00. Funds to be provided through the NY Power
+     Authority construction financing.
+
+     Ayes ________                                               Nays ________
+
+
+     Trustee __________ Moved and Trustee __________ Seconded a resolution authorizing
+     the use of Museum Rosse Reserve funds in the amount of $10,000 for part-time salaries
+     for the Museum for the 2019-2020 budget year.
+
+     Ayes ________                                               Nays ________
+
+     Trustee __________ Moved and Trustee __________ Seconded a resolution to adjourn
+     the Regular Meeting of the Village of Potsdam Board of Trustees of February 3, 2020
+     at ________ p.m.
+
+     Ayes ________                                               Nays _______
+
