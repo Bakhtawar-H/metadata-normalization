@@ -1,4 +1,4 @@
-# Metadata Normalization for Archived Village PDFs (proof-of-concept)
+# Metadata Normalization for Archived Village PDFs
 
 ## Problem
 
